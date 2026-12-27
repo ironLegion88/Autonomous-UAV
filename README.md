@@ -6,7 +6,7 @@
 ## Executive Summary
 This repository documents the end-to-end systems engineering, component analysis, and architectural design of a 6-inch autonomous quadcopter. The platform is engineered to bridge the gap between high-agility FPV multirotors and long-endurance autonomous research drones. 
 
-Due to strict 2.5-month project timeline constraints, this project utilizes a **Systems Engineering and Digital Twin methodology**. Before any physical electrical integration or flight testing was conducted, the entire powertrain, electrical load, software pipeline, and simulation scaffolding were rigorously modeled using component datasheets, thrust tables, and industry data. The physical airframe has been mechanically assembled as a validation of the 3D-printed structural design and component packaging, with electrical integration and maiden flights slated for future work.
+Due to strict 2.5-month project timeline constraints, this project utilizes a **Systems Engineering and Digital Twin methodology**. Before any physical electrical integration or flight testing was conducted, the entire powertrain, electrical load, software pipeline, and simulation scaffolding were rigorously modeled using component datasheets, thrust tables, and industry data. The physical airframe has been mechanically assembled as a check of the modified 3D-printed frame and component packaging, with electrical integration and maiden flights slated for future work.
 
 ## Frame credit and licence
 
