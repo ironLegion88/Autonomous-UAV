@@ -6,7 +6,22 @@
 ## Executive Summary
 This repository documents the end-to-end systems engineering, component analysis, and architectural design of a 6-inch autonomous quadcopter. The platform is engineered to bridge the gap between high-agility FPV multirotors and long-endurance autonomous research drones. 
 
-Due to strict 2.5-month project timeline constraints, this project utilizes a **Systems Engineering and Digital Twin methodology**. Before any physical electrical integration or flight testing was conducted, the entire powertrain, electrical load, software pipeline, and simulation scaffolding were rigorously modeled using component datasheets, thrust tables, and industry data. The physical airframe has been mechanically assembled as a validation of the 3D-printed structural design and component packaging, with electrical integration and maiden flights slated for future work.
+Due to strict 2.5-month project timeline constraints, this project utilizes a **Systems Engineering and Digital Twin methodology**. Before any physical electrical integration or flight testing was conducted, the entire powertrain, electrical load, software pipeline, and simulation scaffolding were rigorously modeled using component datasheets, thrust tables, and industry data. The physical airframe has been mechanically assembled as a check of the modified 3D-printed frame and component packaging, with electrical integration and maiden flights slated for future work.
+
+## Frame credit and licence
+
+The airframe is based on **[FPV drone - featured on GreatScott!](https://www.printables.com/model/196607-fpv-drone-featured-on-greatscott)** by **andreirusu99**, licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
+
+`hardware_cad/frame_files/lower-chassis.stl` and `upper-chassis.stl` are modified versions of the original parts. I changed:
+
+- **Length:** the nose of both plates is 10 mm longer (lower plate 185 to 195 mm, upper plate 188 to 198 mm). The arm mounting holes are unchanged.
+- **Raspberry Pi 4 mount:** four new holes in the upper plate, 58 x 49 mm apart, and a wider waist to support them.
+- **Flight stack:** the lower plate's stack mount moved 12 mm toward the tail.
+- **Other mounting points:** a second four-hole pattern (58 x 41 mm) in the lower plate, extra screw holes near the nose, and moved battery strap slots.
+
+`hardware_cad/custom_mounts/gps-mount.stl` is a GPS mast I added.
+
+The two modified frame files are shared under the same licence as the original, CC BY-NC 4.0: credit andreirusu99, and no commercial use.
 
 ## Project Objectives
 1. **Endurance:** Design a powertrain capable of 15–30 minutes of sustained flight using Li-ion battery chemistry (4S1P/4S2P).
